@@ -10,7 +10,7 @@ Build upon the venerable Z-Machine, a vast amount of stories from all genres is 
 
 Quickstart: http://www.onyxbits.de/content/adding-new-games-library
 
-Out of the box, Text Fiction does not contain any games 
+Out of the box, Text Fiction does not contain any games.
 
 In order to do anything, you first need to import a game (z3, z5, z8 or zblorb format). There are many ways to do this, but the easiest is to select Browse Catalog from the menu. This will open the catalog on this website in a webbrowser. Download any game you like, then simply open your download.
 
@@ -33,6 +33,8 @@ FAQ: http://www.onyxbits.de/faq-page/19
 Handbook: http://www.onyxbits.de/textfiction/handbook
 
 For more information on playing text adventure games see the following: http://www.ifwiki.org/index.php/Starters
+
+Matthew T. Russotto's ZPlet: A Z-Machine for Java: https://sourceforge.net/projects/zplet/ 
 
 ## About zblorb
 
