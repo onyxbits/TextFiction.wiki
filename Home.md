@@ -20,7 +20,7 @@ Sometimes the easy method fails or you may want to import a whole bunch of games
 
 Once a game is properly imported, you can simply start it by selecting it from the list in the app.
 
-You can find games to use with this Android App here: http://www.onyxbits.de/textfiction/games Games can be downloaded from their respective pages. For example: http://www.onyxbits.de/content/lost-pig
+You can find games to use with this Android App here: http://www.onyxbits.de/textfiction/games Games can be downloaded from their respective pages. For example to play [[Lost Pig]] download and open the file found here: http://www.onyxbits.de/content/lost-pig
 
 ## Links
 
