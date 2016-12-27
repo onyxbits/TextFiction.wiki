@@ -36,6 +36,8 @@ For more information on playing text adventure games see the following: http://w
 
 Matthew T. Russotto's ZPlet: A Z-Machine for Java: https://sourceforge.net/projects/zplet/ 
 
+More credits on the [[README]].
+
 ## About zblorb
 
 Blorb is an "IF resource collection format standard", developed by Andrew Plotkin (Zarf). That is, Blorb specifies a method of associating and bundling multimedia resources such as sound, music, and graphics into a story file. The name comes from one of the Infocom spells.
